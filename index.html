@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurakshaSetu - Safety Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>SurakshaSetu</h1>
+                <p>Safety Management Platform</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#safety">Safety Reports</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to SurakshaSetu</h2>
+                <p>Your comprehensive safety management and reporting platform</p>
+                <div class="stats">
+                    <div class="stat-card">
+                        <h3 id="days-counter">0</h3>
+                        <p>Days Without Lost Time Injury</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="hours-counter">0</h3>
+                        <p>Million Man Hours Without LTI</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="safety" class="safety-section">
+            <h2>Safety Observations & CAPA</h2>
+            <div class="safety-forms">
+                <div class="form-card">
+                    <h3>Report Safety Observation</h3>
+                    <form id="safety-form">
+                        <input type="text" placeholder="Observation Title" required>
+                        <textarea placeholder="Detailed Description" required></textarea>
+                        <select>
+                            <option value="">Priority Level</option>
+                            <option value="high">High</option>
+                            <option value="medium">Medium</option>
+                            <option value="low">Low</option>
+                        </select>
+                        <button type="submit">Submit Report</button>
+                    </form>
+                </div>
+                <div class="form-card">
+                    <h3>CAPA Management</h3>
+                    <p>Corrective and Preventive Action tracking</p>
+                    <button class="btn-primary">View CAPA Items</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="dashboard" class="dashboard">
+            <h2>Safety Dashboard</h2>
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h4>Recent Reports</h4>
+                    <ul id="recent-reports">
+                        <li>No reports available</li>
+                    </ul>
+                </div>
+                <div class="dashboard-card">
+                    <h4>Safety Metrics</h4>
+                    <p>Platform is operational and monitoring safety data</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 SurakshaSetu Safety Platform. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
