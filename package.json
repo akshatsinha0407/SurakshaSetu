@@ -1,0 +1,20 @@
+{
+  "name": "suraksha-setu",
+  "version": "1.0.0",
+  "description": "SurakshaSetu Safety Management Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "keywords": [
+    "safety",
+    "management",
+    "platform"
+  ],
+  "author": "SurakshaSetu Team",
+  "license": "MIT"
+}
